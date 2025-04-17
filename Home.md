@@ -5,21 +5,21 @@
 
 <br />
 
-## 목차
-> - [개발 일정](#개발-일정)
-> - [컨벤션 룰](#컨벤션-룰)
-> - [트러블 슈팅](#트러블-슈팅)
-> - [ERD](#ERD)
-> - [API](#API)
-> - [배포 환경 및 CI/CD 파이프라인](#배포-환경-및-CI/CD-파이프라인)
-> - [코드 품질 관리 도구](#코드-품질-관리-도구)
+## 개발 일정
+| 기간 | 주요 작업 |
+| --- | ---------------- |
+| 04/04 ~ 04/13 | 기획 문서 작성 |
+| 04/15 ~ 04/17 | 설계문서 1단계 : erd 설계, 테이블 정의서 작성 |
+| 04/17 ~ 04/19 | 설계문서 2단계 : api 문서 작성 |
 
 <br />
 
-## 개발 일정
-| 기간 | 주요 작업 |
-|------|-------------|
-| MM/DD ~ | 작업 내용 작성 |
+## ERD
+![image](https://github.com/user-attachments/assets/be06322e-7af8-4c86-81ec-001edd843055)
+
+> erd cloud : https://www.erdcloud.com/d/fmghTSSZkqY7cL776
+
+> 테이블 정의서 : https://www.notion.so/1d6327b0321880859bbce542d5ad0083?pvs=4
 
 <br />
 
@@ -114,15 +114,6 @@ deploy |
 
 ## 트러블 슈팅
 - [1. 트러블 슈팅 제목](링크)
-
-<br />
-
-## ERD
-![image](https://github.com/user-attachments/assets/be06322e-7af8-4c86-81ec-001edd843055)
-
-> erd cloud : https://www.erdcloud.com/d/fmghTSSZkqY7cL776
-
-> 테이블 정의서 : https://www.notion.so/1d6327b0321880859bbce542d5ad0083?pvs=4
 
 <br />
 
