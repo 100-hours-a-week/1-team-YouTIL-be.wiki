@@ -14,7 +14,7 @@
 <br />
 
 ## ERD
-![image](https://github.com/user-attachments/assets/be06322e-7af8-4c86-81ec-001edd843055)
+![1조 erd - 제출본-6](https://github.com/user-attachments/assets/82828c3c-7250-4118-bbc2-90d9e43cc0db)
 
 > erd cloud : https://www.erdcloud.com/d/fmghTSSZkqY7cL776
 
