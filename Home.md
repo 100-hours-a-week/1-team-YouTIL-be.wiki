@@ -16,16 +16,16 @@
 ## ERD
 ![1조 erd - 제출본-6](https://github.com/user-attachments/assets/82828c3c-7250-4118-bbc2-90d9e43cc0db)
 
-> erd cloud : https://www.erdcloud.com/d/fmghTSSZkqY7cL776
+- erd cloud : https://www.erdcloud.com/d/fmghTSSZkqY7cL776
 
-> 테이블 정의서 : https://www.notion.so/1da327b0321880ddb03ede8fe8f22f32?pvs=4
+- 테이블 정의서 : https://www.notion.so/1da327b0321880ddb03ede8fe8f22f32?pvs=4
 
 <br />
 
 ## api 명세서
-API 명세서 (구글 스프레드 시트) : https://docs.google.com/spreadsheets/d/14xPnrW6YOOexlFOxxHSQ19Jm4NropFasXRhBX-RRaTM/edit?gid=0#gid=0
+- API 명세서 (구글 스프레드 시트) : https://docs.google.com/spreadsheets/d/14xPnrW6YOOexlFOxxHSQ19Jm4NropFasXRhBX-RRaTM/edit?gid=0#gid=0
 
-Best Practice (노션) : https://www.notion.so/Best-Practice-1de327b0321880edb731fa4ce09888d1?pvs=4
+- Best Practice (노션) : https://www.notion.so/Best-Practice-1de327b0321880edb731fa4ce09888d1?pvs=4
 
 
 ## 컨벤션 룰
