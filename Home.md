@@ -23,9 +23,9 @@
 <br />
 
 ## api 명세서
-구글 스프레드 시트 : https://docs.google.com/spreadsheets/d/14xPnrW6YOOexlFOxxHSQ19Jm4NropFasXRhBX-RRaTM/edit?gid=0#gid=0
+API 명세서 (구글 스프레드 시트) : https://docs.google.com/spreadsheets/d/14xPnrW6YOOexlFOxxHSQ19Jm4NropFasXRhBX-RRaTM/edit?gid=0#gid=0
 
-노션 : https://www.notion.so/api-1d8327b0321880348371f17c04ad8b4f?pvs=4
+Best Practice (노션) : https://www.notion.so/Best-Practice-1de327b0321880edb731fa4ce09888d1?pvs=4
 
 
 ## 컨벤션 룰
