@@ -2,8 +2,6 @@
 
 ## erd cloud : https://www.erdcloud.com/d/fmghTSSZkqY7cL776
 
-## 테이블 정의서 : https://www.notion.so/1da327b0321880ddb03ede8fe8f22f32?pvs=4
-
 ### users
 - “YouTIL” 의 회원 정보를 담은 테이블입니다.
 - 하나의 `User`는 여러개의 `TIL` 을 생성할 수 있기 때문에 `tils` 테이블과 `One To Many`  관계로 연결됩니다.
