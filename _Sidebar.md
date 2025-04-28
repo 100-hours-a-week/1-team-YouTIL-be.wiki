@@ -8,5 +8,5 @@
 ## 📋 설계 문서
 - [1단계 : ERD](https://github.com/100-hours-a-week/1-team-YouTIL-be/wiki/설계문서-1단계-:-ERD)
 - [2단계 : API 명세서 & Best Practice](https://github.com/100-hours-a-week/1-team-YouTIL-be/wiki/설계문서-2단계-:-API-명세서)
-- [3단계 : 기술 정의서]()
+- [3단계 : 기술 정의서](https://github.com/100-hours-a-week/1-team-YouTIL-be/wiki/설계문서-3단계-:-기술정의서)
 - [4단계 : 도메인 테크스펙]()
