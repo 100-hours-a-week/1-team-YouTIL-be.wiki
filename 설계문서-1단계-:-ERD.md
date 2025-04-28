@@ -1,7 +1,8 @@
-![image](https://github.com/user-attachments/assets/db610418-eb94-4f97-8c3e-ae0aa605ce6d)
-
 ## erd cloud : https://www.erdcloud.com/d/fmghTSSZkqY7cL776
 
+![image](https://github.com/user-attachments/assets/db610418-eb94-4f97-8c3e-ae0aa605ce6d)
+
+## 테이블 정의서
 ### users
 - “YouTIL” 의 회원 정보를 담은 테이블입니다.
 - 하나의 `User`는 여러개의 `TIL` 을 생성할 수 있기 때문에 `tils` 테이블과 `One To Many`  관계로 연결됩니다.
