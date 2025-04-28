@@ -34,3 +34,7 @@
 ## 기술 정의서
 
 https://www.notion.so/3-1de327b0321880b9986fc91972928289?pvs=4
+
+## 도메인 별 테크스펙
+
+https://www.notion.so/4-1de327b0321880a99381e322c27f6321?pvs=4
