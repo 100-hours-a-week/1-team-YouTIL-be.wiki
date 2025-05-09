@@ -1,1 +1,1 @@
-- [5/9 최적화 리스트업]()
+- [5/9 최적화 리스트업](https://github.com/100-hours-a-week/1-team-YouTIL-be/wiki/5-9-%EC%B5%9C%EC%A0%81%ED%99%94)
