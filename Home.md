@@ -38,3 +38,11 @@ https://www.notion.so/3-1de327b0321880b9986fc91972928289?pvs=4
 ## 도메인 별 테크스펙
 
 https://www.notion.so/4-1de327b0321880a99381e322c27f6321?pvs=4
+
+## 인증 인가 설계 문서
+
+https://unequaled-forgery-7f1.notion.site/5-1f7327b0321880019661c942395d5660
+
+## 비동기 아키텍처
+
+https://unequaled-forgery-7f1.notion.site/6-1f8327b032188063b15ff59fa2a4af98
